@@ -1,0 +1,34 @@
+#Research Topic
+"A Comparative Analysis of Nutritional Composition Across Different Food Categories."
+
+#Introduction
+Food plays an important role in maintaining human health, and its nutritional composition varies across different food categories. This project uses Python to analyse and compare nutrients such as calories, protein, carbohydrates, fat, iron and vitamin C across various food categories."
+
+# Research Objectives
+1.To examine the nutritional profiles across various food categories.
+2.This analysis aims to evaluate and contrast the mean concentrations of calories, protein, carbohydrates, fat, iron, and vitamin C when categorized by distinct food groups.
+3.The objective is to pinpoint the specific food categories that exhibit the most pronounced and least significant nutritional profiles. 
+
+#Research Question
+1.How does nutritional composition vary across different food categories in terms of calories, protein, carbohydrates, fat, iron and vitamin?
+
+#Finding
+1. The dataset contains 205 food items.The dataset includes 205 food items divided into 61 different food categories. It contains eight columns, including food name, category and six nutritional variables.
+2. Dried fruits contain relatively high carbohydrates.The dataset shows that dried fruits such as dried apples contain 65.89 carbohydrates, while dried mangoes and other dried fruits also appear among the foods with high calorie values. This suggests that dried fruits can be an important source of carbohydrates.
+3. Protein content varies significantly among food items.The average protein content across the dataset is 2.85, while the highest recorded value is 17.80. Pork loin filets have the highest protein value among the displayed food items. This indicates that some foods provide considerably more protein than others.
+4. Some foods are high in calories but also contain protein.The filtering analysis identifies food items containing more than 200 calories and more than 5 grams of protein. Examples include orange chicken and certain garlic bread products. This suggests that some foods can provide both energy and protein.
+5. Nutritional differences also exist within the same food category.For example, raw apples contain 61 calories, while candied apples contain 134 calories. Similarly, raw tomatoes contain 20 calories, whereas sun-dried tomatoes contain 258 calories. This indicates that food preparation and processing can influence nutritional composition even within the same category.
+6. Vegetable categories generally show variation in calorie content.The Vegetables and Vegetable Products category has an average calorie value of 133.59. However, its minimum calorie value is 16 and its maximum is 390. This demonstrates that even foods within the same category can have different nutritional characteristics.
+7. Iron content varies among different food items.The average iron content is 0.85, while the maximum recorded value is 9.09.
+
+#Limitation
+1.Limited dataset size
+The study is based on only 205 food items belonging to 61 different food categories. This relatively small dataset may not represent the nutritional composition of all available foods.
+2.Missing nutritional information
+The dataset contains missing values for iron (2 entries) and vitamin C (3 entries). These missing values may affect the accuracy and completeness of the nutritional analysis.
+3.Unequal distribution of food categories
+The number of food items differs across categories. For example, some categories contain only one food item, whereas Vegetables and Vegetable Products contains 17 items.
+4.Limited variety of food items
+The dataset includes selected food items rather than all varieties of foods. Therefore, the findings cannot represent the nutritional composition of every food available in the market or consumed by different populations.
+5.Limited statistical analysis
+The study mainly uses descriptive statistics such as mean, median, minimum and maximum values. It does not include advanced statistical tests to determine whether nutritional differences between food categories are statistically significant.
